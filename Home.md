@@ -1,1 +1,1 @@
-Welcome to the UTF8.js wiki!
+UTF8.js は UTF16 と UTF8 の相互変換機能を提供します。
