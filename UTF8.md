@@ -1,4 +1,7 @@
-## API
+# API
+
+UTF8 オブジェクトは WebModule 名前空間に配置されています。  
+利用時は `window.WebModule.UTF8.xxx` と記述してください。
 
 ```js
 var UTF8 = {
